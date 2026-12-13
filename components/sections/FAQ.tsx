@@ -41,14 +41,8 @@ export default function FAQ() {
     <section className="section-padding bg-white">
       <div className="container mx-auto max-w-5xl px-4">
         <SectionHeading subtitle="FAQ" title="Frequently Asked" highlight="Questions" />
-        {/* Desktop - 2 column grid */}
-        <div className="hidden md:grid md:grid-cols-2 gap-4">
-          {visibleFaqs.map((faq, i) => (
-            <AccordionItem key={faq.question} question={faq.question} answer={faq.answer} isOpen={activeIndex === i} onClick={() => handleClick(i)} />
-          ))}
-        </div>
-        {/* Mobile - single column */}
-        <div className="md:hidden">
+        {/* Single list: 1 column on mobile, 2 columns from md up */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
           {visibleFaqs.map((faq, i) => (
             <AccordionItem key={faq.question} question={faq.question} answer={faq.answer} isOpen={activeIndex === i} onClick={() => handleClick(i)} />
           ))}
