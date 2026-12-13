@@ -23,11 +23,11 @@ export default function Navbar() {
         scrolled ? "bg-white shadow-md" : "bg-white/95 backdrop-blur-sm"
       }`}
     >
-      {/* Blue information strip: stats kept at opposite ends */}
+      {/* Blue information strip: wraps on narrow screens, single line on sm+ */}
       <div className="bg-[#0A5BFF] text-white">
-        <div className="mx-auto flex h-7 max-w-7xl items-center justify-between gap-2 px-3 sm:px-4">
-          <span className="text-[10px] font-semibold sm:text-xs">40+ Years of Experience</span>
-          <span className="text-right text-[10px] font-semibold sm:text-xs">10,00,000+ Cars Serviced</span>
+        <div className="mx-auto flex min-h-7 max-w-7xl items-center justify-between gap-2 px-3 py-1 sm:h-7 sm:flex-nowrap sm:py-0 sm:px-4">
+          <span className="text-[10px] font-semibold leading-tight sm:text-[11px] sm:truncate">Free pickup &amp; drop across East Delhi &amp; Ghaziabad</span>
+          <span className="shrink-0 text-right text-[10px] font-semibold leading-tight sm:text-[11px]">10,00,000+ Cars Serviced&nbsp;·&nbsp;Since 1993</span>
         </div>
       </div>
 

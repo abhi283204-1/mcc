@@ -9,7 +9,7 @@ export default function Brands() {
   return (
     <section id="brands" className="section-padding bg-gray-50">
       <div className="container mx-auto max-w-7xl px-4">
-        <SectionHeading subtitle="OES BRANDS AVAILABLE" title="All Major" highlight="Car Brands" />
+        <SectionHeading subtitle="ALL BRANDS SERVICED" title="All Major" highlight="Car Brands" />
         <div className="relative">
           <Swiper
             modules={[Navigation, Autoplay]}

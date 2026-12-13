@@ -8,7 +8,7 @@ export default function Process() {
   return (
     <section className="section-padding bg-gray-50">
       <div className="container mx-auto max-w-7xl px-4">
-        <SectionHeading subtitle="OUR PROCESS" title="Simple & Honest" highlight="Car Service Process in Delhi" />
+        <SectionHeading subtitle="OUR PROCESS" title="Simple & Honest" highlight="Car Service Process in Delhi NCR" />
         <div className="relative">
           {/* Connection line - dashed blue */}
           <div className="hidden md:block absolute top-12 left-[12%] right-[12%] h-0.5 z-0 border-t-[3px] border-dashed border-primary" />

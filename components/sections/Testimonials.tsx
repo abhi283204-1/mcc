@@ -21,9 +21,9 @@ export default function Testimonials() {
             breakpoints={{ 640: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } }}
             className="!pb-12"
           >
-            {TESTIMONIALS.map((t) => (
+            {TESTIMONIALS.map((t, index) => (
               <SwiperSlide key={t.name}>
-                <TestimonialCard {...t} />
+                <TestimonialCard {...t} index={index} />
               </SwiperSlide>
             ))}
           </Swiper>
@@ -33,6 +33,18 @@ export default function Testimonials() {
           <button className="test-next absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 z-10 w-10 h-10 rounded-full bg-white shadow-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
             <ChevronRight className="w-5 h-5" />
           </button>
+        </div>
+
+        {/* Link to full Google reviews */}
+        <div className="mt-6 flex justify-center">
+          <a
+            href="https://www.google.com/maps?cid=4867404273702234050"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-lg border border-primary px-6 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
+          >
+            Read all 200+ reviews on Google →
+          </a>
         </div>
       </div>
     </section>

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Home, Wrench, Phone, User } from "lucide-react";
+import { Home, Wrench, Phone, Info } from "lucide-react";
 
 export default function MobileBottomNav() {
   return (
@@ -20,8 +20,8 @@ export default function MobileBottomNav() {
           <span className="text-[10px] font-medium">Call us</span>
         </a>
         <Link href="/about" className="flex flex-col items-center gap-0.5 text-gray-600">
-          <User size={20} />
-          <span className="text-[10px] font-medium">Account</span>
+          <Info size={20} />
+          <span className="text-[10px] font-medium">About</span>
         </Link>
         <a href="https://wa.me/919654700404" target="_blank" className="flex flex-col items-center gap-0.5 text-green-600">
           <img src="/images/Icons/whatsapp.png" alt="WhatsApp" className="w-5 h-5" />

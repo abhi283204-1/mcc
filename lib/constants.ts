@@ -34,11 +34,8 @@ export const SERVICES = [
 
 export const BEFORE_AFTER = [
   { title: "Dent Removal", before: "/images/before2.jpg", after: "/images/after2.jpg" },
-  { title: "Ceramic Coating", before: "/images/before3.jpg", after: "/images/after3.jpg" },
-  { title: "Car Detailing", before: "/images/before2.jpg", after: "/images/after1.jpg" },
-  { title: "Dent Removal", before: "/images/before3.jpg", after: "/images/after2.jpg" },
-  { title: "Ceramic Coating", before: "/images/before2.jpg", after: "/images/after3.jpg" },
-  { title: "Car Detailing", before: "/images/before3.jpg", after: "/images/after1.jpg" },
+  { title: "Dent Removal", before: "/images/before2.jpg", after: "/images/after3.jpg" },
+  { title: "Dent Removal", before: "/images/before2.jpg", after: "/images/after2.jpg" },
 ];
 
 export const WHY_CHOOSE_US = [
@@ -51,10 +48,12 @@ export const WHY_CHOOSE_US = [
 ];
 
 export const TESTIMONIALS = [
-  { name: "Rahul Sharma", car: "Hyundai i20", rating: 5, text: "Excellent service and very professional staff. My car feels like new now. Highly recommended!", image: "/images/Icons/rahul.jpeg" },
-  { name: "Vikram Malhotra", car: "Honda City", rating: 5, text: "Very transparent pricing and genuine parts used. Will definitely come again for my next service.", image: "/images/Icons/vikram.jpeg" },
-  { name: "Amit Verma", car: "Maruti Swift", rating: 5, text: "Best car service center in East Delhi. Quick service and friendly behavior.", image: "/images/Icons/amit.jpeg" },
-  { name: "Priya Singh", car: "Toyota Innova", rating: 5, text: "Amazing ceramic coating work. My car looks brand new. Great value for money!", image: "/images/Icons/priya.jpeg" },
+  { name: "Bhuwant Mittal", rating: 5, text: "Got my Baleno fully repaired externally, the team did an unbelievable job. Highly recommend", source: "Google review" },
+  { name: "Tushar Nirman", rating: 5, text: "I was very impressed with the service and the way they worked on my car.", source: "Google review" },
+  { name: "Adesh Karnwal", rating: 5, text: "Best denting, painting, and car washing. And best services.", source: "Google review" },
+  { name: "Sarthak Chauhan", rating: 5, text: "Work done in full detailing. Owner is so cooperative", source: "Google review" },
+  { name: "Girish Kandpal", rating: 5, text: "Very nice service and i would recommend all to come pay them a visit", source: "Google review" },
+  { name: "Ritesh Yagyanik", rating: 5, text: "Very nice genuine service center", source: "Google review" },
 ];
 
 export const FAQS = [
@@ -82,6 +81,7 @@ export const PROCESS_STEPS = [
 export const AREAS = [
   "Dilshad Garden", "Shahdara", "Vivek Vihar", "East Delhi",
   "Ghaziabad", "Mayur Vihar", "Preet Vihar", "Vaishali",
+  "Laxmi Nagar", "Sahibabad", "Indirapuram",
 ];
 
 export const BRANDS = [
@@ -144,7 +144,7 @@ export const FOOTER_LINKS = {
     { label: "Home", href: "/" },
     { label: "Services", href: "#services" },
     { label: "About Us", href: "/about" },
-    { label: "Gallery", href: "#before-after" },
+    { label: "Gallery", href: "/gallery" },
     { label: "Brands", href: "/#brands" },
     { label: "Contact Us", href: "/contact" },
     { label: "Terms & Conditions", href: "/terms-and-conditions" },

@@ -4,7 +4,7 @@ import Footer from "@/components/sections/Footer";
 import ServiceCategoryTabs from "@/components/ac-service/ServiceCategoryTabs";
 import PackageCard from "@/components/ac-service/PackageCard";
 import CarBrandGrid from "@/components/ac-service/CarBrandGrid";
-import VideoReviews from "@/components/sections/VideoReviews";
+// VideoReviews import removed — hidden until real videos are ready
 import Testimonials from "@/components/sections/Testimonials";
 import Process from "@/components/sections/Process";
 import Areas from "@/components/sections/Areas";
@@ -253,7 +253,7 @@ export default async function ClutchBodyPartsPage() {
             </div>
           </div>
         </div>
-        <VideoReviews />
+        {/* <VideoReviews /> — hidden until real videos are ready */}
         <Testimonials />
         <Process />
         <Areas />

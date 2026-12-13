@@ -118,7 +118,7 @@ export default function HeroBanner() {
             <h1 className="mb-3 text-[30px] font-extrabold leading-[1.25] text-white">
               Trusted Car Repair &
               Multi-Brand Service
-              Center <span className="text-[#0b46bf]">in Delhi</span>.
+              Center <span className="text-[#0b46bf]">in Delhi NCR</span>.
             </h1>
 
             <p className="mb-5 text-[13px] font-medium leading-[22px] text-white/80">
@@ -146,9 +146,9 @@ export default function HeroBanner() {
             <div className="grid grid-cols-2 gap-3 mt-4">
               {[
                 { img: "/images/Icons/experience-icon.svg", value: "40+", label: "Years Experience" },
-                { img: "/images/Icons/car-icon.svg", value: "1Lakh+", label: "Cars Serviced" },
+                { img: "/images/Icons/car-icon.svg", value: "10,00,000+", label: "Cars Serviced" },
                 { icon: CheckCircle, value: "Multi-Brand", label: "Experts" },
-                { icon: Shield, value: "100%", label: "Customer Satisfaction" },
+                { icon: Shield, value: "5.0★", label: "Google Rating" },
               ].map((stat) => (
                 <div
                   key={stat.label}
@@ -160,7 +160,7 @@ export default function HeroBanner() {
                     stat.icon && <stat.icon className="w-7 h-7 text-[#0A5BFF] flex-shrink-0" />
                   )}
                   <div>
-                    <p className="text-[16px] font-bold leading-tight text-gray-900">{stat.value}</p>
+                    <p className="text-[13px] font-bold leading-tight text-gray-900">{stat.value}</p>
                     <p className="text-[11px] leading-tight text-gray-500">{stat.label}</p>
                   </div>
                 </div>
@@ -210,7 +210,7 @@ export default function HeroBanner() {
                   Trusted Car Repair &
                   <br /> Multi-Brand Service
                   <br /> Center{" "}
-                  <span className="text-[#0b46bf]">in Delhi</span>.
+                  <span className="text-[#0b46bf]">in Delhi NCR</span>.
                 </h1>
 
                 <p className="mb-5 max-w-[420px] text-[14px] leading-[22px] text-white/80">
@@ -239,9 +239,9 @@ export default function HeroBanner() {
               <div className="flex flex-wrap items-stretch gap-2 lg:gap-3 xl:flex-nowrap">
                 {[
                   { icon: null, img: "/images/Icons/experience-icon.svg", value: "40+", label: "Years Experience" },
-                  { icon: null, img: "/images/Icons/car-icon.svg", value: "1Lakh+", label: "Cars Serviced" },
+                  { icon: null, img: "/images/Icons/car-icon.svg", value: "10,00,000+", label: "Cars Serviced" },
                   { icon: CheckCircle, img: null, value: "Multi-Brand", label: "Experts" },
-                  { icon: Shield, img: null, value: "100%", label: "Customer Satisfaction" },
+                  { icon: Shield, img: null, value: "5.0★", label: "Google Rating" },
                 ].map((stat) => (
                   <div
                     key={stat.label}

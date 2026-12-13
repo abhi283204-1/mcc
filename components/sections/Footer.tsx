@@ -1,6 +1,6 @@
 "use client";
 
-import { MapPin, Mail, Phone } from "lucide-react";
+import { MapPin, Mail, Phone, Clock } from "lucide-react";
 import { FOOTER_LINKS, CONTACT_INFO } from "@/lib/constants";
 
 const SOCIAL_ICONS = {
@@ -26,16 +26,23 @@ export default function Footer() {
               Professional car care services with trust, quality &amp; transparency. Your car is in safe hands.
             </p>
             <div className="flex flex-wrap items-center gap-3">
-              {(Object.keys(SOCIAL_ICONS) as Array<keyof typeof SOCIAL_ICONS>).map((social) => (
-                <a
-                  key={social}
-                  href={CONTACT_INFO.socials[social]}
-                  aria-label={social}
-                  className="flex shrink-0 items-center justify-center transition-opacity hover:opacity-80"
-                >
-                  <img src={SOCIAL_ICONS[social]} alt="" className="h-7 w-auto object-contain" loading="lazy" />
-                </a>
-              ))}
+              {(Object.keys(SOCIAL_ICONS) as Array<keyof typeof SOCIAL_ICONS>).map((social) => {
+                const href = CONTACT_INFO.socials[social];
+                // Only render the icon when a real URL has been provided (not "#" placeholder)
+                if (!href || href === "#") return null;
+                return (
+                  <a
+                    key={social}
+                    href={href}
+                    aria-label={social}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex shrink-0 items-center justify-center transition-opacity hover:opacity-80"
+                  >
+                    <img src={SOCIAL_ICONS[social]} alt="" className="h-7 w-auto object-contain" loading="lazy" />
+                  </a>
+                );
+              })}
             </div>
           </div>
 
@@ -80,7 +87,7 @@ export default function Footer() {
               <li className="flex min-w-0 items-start gap-2 text-sm">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-white" />
                 <a
-                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CONTACT_INFO.address)}`}
+                  href="https://www.google.com/maps?cid=4867404273702234050"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="min-w-0 break-words font-semibold uppercase leading-6 text-white transition-opacity hover:opacity-80 [overflow-wrap:anywhere]"
@@ -108,6 +115,12 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
+              <li className="flex min-w-0 items-start gap-2 text-sm">
+                <Clock className="mt-1 h-4 w-4 shrink-0 text-white" />
+                <span className="min-w-0 break-words leading-6 [overflow-wrap:anywhere]">
+                  Mon–Sun 9:30 AM – 7:00 PM · Tuesday closed
+                </span>
+              </li>
             </ul>
           </div>
         </div>

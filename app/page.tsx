@@ -8,7 +8,7 @@ import FAQ from "@/components/sections/FAQ";
 import Process from "@/components/sections/Process";
 import Areas from "@/components/sections/Areas";
 import Brands from "@/components/sections/Brands";
-import VideoReviews from "@/components/sections/VideoReviews";
+// VideoReviews import removed — hidden until real videos are ready
 import CTAStrip from "@/components/sections/CTAStrip";
 import Footer from "@/components/sections/Footer";
 
@@ -22,7 +22,7 @@ export default function Home() {
         <BeforeAfter />
         <WhyChooseUs />
         <Testimonials />
-        <VideoReviews />
+        {/* <VideoReviews /> — hidden until real videos are ready */}
         <Process />
         <Areas />
         <Brands />

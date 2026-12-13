@@ -75,7 +75,7 @@ export default function AboutPage() {
   return (
     <>
       <Navbar />
-      <main className="pt-[74px]">
+      <main className="pt-[86px]">
         {/* 1. HERO BANNER */}
         <section className="relative h-[320px] md:h-[420px] overflow-hidden">
           <img src="/images/mcc-banner.jpg" alt="Mittal Car Care Workshop" className="absolute inset-0 w-full h-full object-cover" />
@@ -91,7 +91,7 @@ export default function AboutPage() {
               ABOUT MITTAL CAR CARE
             </motion.span>
             <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} className="text-xl md:text-3xl lg:text-[36px] font-bold text-white leading-tight max-w-2xl">
-              Your Trusted Multi-Brand Car Service Partner in Delhi
+              Your Trusted Multi-Brand Car Service Partner in Delhi NCR
             </motion.h1>
             <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} className="text-gray-200 text-xs md:text-sm mt-4 max-w-xl leading-relaxed">
               We provide professional car repair, detailing, diagnostics, denting-painting and premium car care services with transparency, genuine parts, and expert technicians.
@@ -125,7 +125,7 @@ export default function AboutPage() {
                 <span className="text-[#0A5BFF] text-sm font-semibold">Who We Are</span>
                 <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mt-2 mb-5 leading-tight">Complete Car Care Solutions Under One Roof</h2>
                 <div className="space-y-3 text-gray-500 text-sm leading-relaxed">
-                  <p>Mittal Car Care is a trusted multi-brand car service center in Delhi with over 10 years of experience. We specialize in car repair, diagnostics, denting-painting, detailing, and all mechanical services.</p>
+                  <p>Mittal Car Care is a trusted multi-brand car service center in Raj Bagh, Sahibabad (Delhi NCR). Our family has been in the car care business since 1984, and Mittal Car Care has served car owners since 1993. We specialize in car repair, diagnostics, denting-painting, detailing, and all mechanical services.</p>
                   <p>We use 100% genuine spare parts, modern diagnostic tools, and employ certified technicians to deliver the best results. Our commitment to transparency means no hidden charges — you only pay for what you need.</p>
                   <p>With complimentary pickup & drop services and insurance claim assistance, we make car care hassle-free for thousands of satisfied customers across Delhi NCR.</p>
                 </div>
@@ -340,7 +340,7 @@ export default function AboutPage() {
           <div className="max-w-[1280px] mx-auto px-6">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
               {[
-  { value: "1 Lakh+", label: "Cars Serviced" },
+  { value: "10,00,000+", label: "Cars Serviced" },
   { value: "40+", label: "Years Experience" },
   { value: "98%", label: "Customer Satisfaction" },
   { value: "20+", label: "Expert Technicians" },
