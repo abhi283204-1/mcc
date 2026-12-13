@@ -97,7 +97,7 @@ export default function HeroBanner() {
         {/* Banner Image with overlaid content */}
         <div className="relative w-full aspect-[9/18] overflow-hidden">
           <Image
-            src="/images/mobile-banner.png"
+            src="/images/mobile-banner.webp"
             alt="Mittal Car Care Workshop"
             fill
             className="object-cover"
@@ -173,7 +173,7 @@ export default function HeroBanner() {
       {/* DESKTOP LAYOUT */}
       <section className="relative w-full min-h-[480px] overflow-hidden bg-gray-900 hidden md:block">
         <Image
-          src="/images/banner-image.png"
+          src="/images/banner-image.webp"
           alt="Mittal Car Care Workshop"
           fill
           className="object-cover object-top"
