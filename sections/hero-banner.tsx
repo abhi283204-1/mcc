@@ -115,11 +115,11 @@ export default function HeroBanner() {
               MULTI-BRAND CAR SERVICE CENTER
             </span>
 
-            <h1 className="mb-3 text-[30px] font-extrabold leading-[1.25] text-white">
+            <p className="mb-3 text-[30px] font-extrabold leading-[1.25] text-white">
               Trusted Car Repair &
               Multi-Brand Service
-              Center <span className="text-[#0b46bf]">in Delhi NCR</span>.
-            </h1>
+              Center <span className="text-[#0b46bf]">in Ghaziabad</span>.
+            </p>
 
             <p className="mb-5 text-[13px] font-medium leading-[22px] text-white/80">
               Professional diagnostics, repair, detailing, denting-painting and premium car care services under one roof.
@@ -148,7 +148,7 @@ export default function HeroBanner() {
                 { img: "/images/Icons/experience-icon.svg", value: "40+", label: "Years Experience" },
                 { img: "/images/Icons/car-icon.svg", value: "10,00,000+", label: "Cars Serviced" },
                 { icon: CheckCircle, value: "Multi-Brand", label: "Experts" },
-                { icon: Shield, value: "5.0★", label: "Google Rating" },
+                { icon: Shield, value: "4.9★", label: "Google Rating" },
               ].map((stat) => (
                 <div
                   key={stat.label}
@@ -210,7 +210,7 @@ export default function HeroBanner() {
                   Trusted Car Repair &
                   <br /> Multi-Brand Service
                   <br /> Center{" "}
-                  <span className="text-[#0b46bf]">in Delhi NCR</span>.
+                  <span className="text-[#0b46bf]">in Ghaziabad</span>.
                 </h1>
 
                 <p className="mb-5 max-w-[420px] text-[14px] leading-[22px] text-white/80">
@@ -219,7 +219,7 @@ export default function HeroBanner() {
 
                 <div className="flex items-center gap-3">
                   <a
-                    href="#book"
+                    href="/select-car"
                     className="inline-flex h-10 shrink-0 items-center gap-2 rounded-lg bg-[#0A5BFF] px-4 sm:px-6 text-[14px] font-semibold text-white transition-colors hover:bg-blue-700"
                   >
                     <img src="/images/Icons/book-service.svg" alt="" className="w-5 h-5" />
@@ -241,7 +241,7 @@ export default function HeroBanner() {
                   { icon: null, img: "/images/Icons/experience-icon.svg", value: "40+", label: "Years Experience" },
                   { icon: null, img: "/images/Icons/car-icon.svg", value: "10,00,000+", label: "Cars Serviced" },
                   { icon: CheckCircle, img: null, value: "Multi-Brand", label: "Experts" },
-                  { icon: Shield, img: null, value: "5.0★", label: "Google Rating" },
+                  { icon: Shield, img: null, value: "4.9★", label: "Google Rating" },
                 ].map((stat) => (
                   <div
                     key={stat.label}

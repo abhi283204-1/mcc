@@ -20,6 +20,7 @@ import {
 import Link from "next/link";
 import Navbar from "@/components/navbar";
 import Footer from "@/components/sections/Footer";
+import { track } from "@/lib/track";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -153,6 +154,7 @@ export default function ContactPage() {
       }
 
       setSubmitted(true);
+      track("contact_form_submitted", { service: formData.service || "" });
 
       // Preserve the existing WhatsApp hand-off after the lead is saved.
       const whatsappNumber = "919654700404";
@@ -188,7 +190,7 @@ export default function ContactPage() {
               CONTACT MITTAL CAR CARE
             </motion.span>
             <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="text-2xl md:text-4xl lg:text-[42px] font-bold text-white leading-tight max-w-2xl">
-              Get In Touch With Delhi NCR&apos;s Trusted Car Care Experts
+              Get In Touch With Ghaziabad&apos;s Trusted Car Care Experts
             </motion.h1>
             <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="text-gray-200 text-sm md:text-base mt-4 max-w-xl leading-relaxed">
               Book your car service, request a callback, or visit our workshop for professional multi-brand car care solutions.

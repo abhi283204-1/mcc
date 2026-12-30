@@ -91,7 +91,7 @@ export default function AboutPage() {
               ABOUT MITTAL CAR CARE
             </motion.span>
             <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} className="text-xl md:text-3xl lg:text-[36px] font-bold text-white leading-tight max-w-2xl">
-              Your Trusted Multi-Brand Car Service Partner in Delhi NCR
+              Your Trusted Multi-Brand Car Service Partner in Ghaziabad
             </motion.h1>
             <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} className="text-gray-200 text-xs md:text-sm mt-4 max-w-xl leading-relaxed">
               We provide professional car repair, detailing, diagnostics, denting-painting and premium car care services with transparency, genuine parts, and expert technicians.
@@ -342,8 +342,8 @@ export default function AboutPage() {
               {[
   { value: "10,00,000+", label: "Cars Serviced" },
   { value: "40+", label: "Years Experience" },
-  { value: "98%", label: "Customer Satisfaction" },
-  { value: "20+", label: "Expert Technicians" },
+  { value: "4.9★", label: "Google Rating" },
+  { value: "200+", label: "Google Reviews" },
 ].map((stat, i) => (
                 <motion.div key={stat.label} initial={{ opacity: 0, scale: 0.8 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ delay: i * 0.1, duration: 0.4 }}>
                   <p className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white">{stat.value}</p>
@@ -426,7 +426,7 @@ export default function AboutPage() {
             <div className="grid md:grid-cols-2 gap-10 items-center">
               <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }}>
                 <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight">Trusted By Thousands of Car Owners</h2>
-                <p className="text-gray-500 text-sm mt-4 leading-relaxed">Over 5000+ vehicles serviced with a 98% satisfaction rate. Our commitment to quality, genuine parts, and transparent pricing has earned the trust of car owners across Delhi NCR.</p>
+                <p className="text-gray-500 text-sm mt-4 leading-relaxed">Rated 4.9★ on Google by 200+ customers. Our commitment to quality, genuine parts, and transparent pricing has earned the trust of car owners across Ghaziabad and East Delhi.</p>
               </motion.div>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
                 {trustBadges.map((badge, i) => (

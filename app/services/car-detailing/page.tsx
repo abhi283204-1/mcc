@@ -16,7 +16,7 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Car Detailing Services in Ghaziabad | Mittal Car Care",
+  title: "PPF & Ceramic Coating in Ghaziabad | Mittal Car Care",
   description: "Professional car detailing services in Ghaziabad. Ceramic coating, teflon coating, PPF, rubbing & polishing, anti-rust coating for all car brands.",
 };
 

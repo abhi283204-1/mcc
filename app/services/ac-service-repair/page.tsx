@@ -16,8 +16,8 @@ import {
   type MccPackage,
 } from "@/lib/mcc-api";
 export const metadata: Metadata = {
-  title: "AC Service & Repair in Delhi | Mittal Car Care",
-  description: "Professional AC service, gas refilling, compressor repair and cooling system diagnostics for all car brands in Delhi.",
+  title: "Car AC Service & Repair in Ghaziabad | Mittal Car Care",
+  description: "Professional AC service, gas refilling, compressor repair and cooling system diagnostics for all car brands in Ghaziabad.",
 };
 
 const servicePackages = [
@@ -241,7 +241,7 @@ const mergedUnder199 = mergeActivePackages(under199);
                 AC Service & Repair in Ghaziabad
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted local <span className="font-semibold text-gray-900">car AC specialist</span> serving Delhi with premium doorstep AC service & repair.
+                Your trusted local <span className="font-semibold text-gray-900">car AC specialist</span> serving Ghaziabad with premium doorstep AC service & repair.
               </p>
 
               {/* Service Packages */}

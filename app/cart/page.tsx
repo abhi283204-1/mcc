@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useCart } from "@/lib/CartContext";
 import { getMccServices, getActiveMccService, } from "@/lib/mcc-api";
 import { X, ShieldCheck, ChevronRight, ArrowRight, MapPin, ArrowLeft } from "lucide-react";
+import { track } from "@/lib/track";
 
 // Shape of a coupon returned by GET /mcc/v1/coupons
 interface AvailableCoupon {
@@ -364,6 +365,7 @@ export default function CartPage() {
                         if (!bookingResponse.ok || !bookingResult.success) {
                           throw new Error(bookingResult.message || `Booking creation failed (HTTP ${bookingResponse.status}).`);
                         }
+                        track("booking_submitted", { value: bookingResult.total_amount ?? 0, currency: "INR", items: items.length });
 
                         // Build order payload for the existing email flow.
                         const orderData = {

@@ -17,8 +17,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Car Services in Delhi | Mittal Car Care",
-  description: "Scheduled car service packages, brake maintenance and repair for all car brands in Delhi. Basic, Standard & Comprehensive services available.",
+  title: "Car Service & Repair in Ghaziabad | Mittal Car Care",
+  description: "Scheduled car service packages, brake maintenance and repair for all car brands in Ghaziabad. Basic, Standard & Comprehensive services available.",
 };
 
 const scheduledPackages = [
@@ -196,7 +196,7 @@ export default async function CarServicesPage() {
                 Car Services in Ghaziabad
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted local <span className="font-semibold text-gray-900">car service specialist</span> serving Delhi with premium scheduled car service & brake maintenance.
+                Your trusted local <span className="font-semibold text-gray-900">car service specialist</span> serving Ghaziabad with premium scheduled car service & brake maintenance.
               </p>
 
               {/* Scheduled Packages */}
