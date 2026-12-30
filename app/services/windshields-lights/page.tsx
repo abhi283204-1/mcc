@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Windshields & Lights in Ghaziabad | Mittal Car Care",
-  description: "Professional windshield replacement, door glass replacement, headlight, taillight, fog light and side mirror replacement services in Ghaziabad.",
+  title: "Car Windshield & Lights in Ghaziabad | Mittal Car Care",
+  description: "Windshield and door glass replacement, headlight restoration and LED upgrades at Raj Bagh, Sahibabad, Ghaziabad. Call 96547 00404.",
 };
 
 const windshields = [

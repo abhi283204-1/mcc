@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Tyres & Wheel Care in Ghaziabad | Mittal Car Care",
-  description: "Car tyre replacement from top brands like Apollo, MRF, JK, Bridgestone, GoodYear. Complete wheel care services in Ghaziabad.",
+  title: "Car Tyres & Wheel Alignment in Ghaziabad | Mittal Car Care",
+  description: "Car tyre replacement, computerised wheel alignment and balancing at Raj Bagh, Sahibabad, Ghaziabad. All car brands. Call 96547 00404.",
 };
 
 const apolloTyres = [

@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Car Inspection & Diagnostics in Ghaziabad | Mittal Car Care",
-  description: "Professional car inspection, diagnostics, engine scanning, road trip inspection and second-hand car inspection services in Ghaziabad.",
+  title: "Computer Car Scanning in Ghaziabad | Mittal Car Care",
+  description: "Computer car scanning and diagnostics: we read every fault code first, so you pay only for the repair you need. Raj Bagh, Sahibabad, Ghaziabad.",
 };
 
 const inspections = [

@@ -17,7 +17,7 @@ import {
 } from "@/lib/mcc-api";
 export const metadata: Metadata = {
   title: "Car AC Service & Repair in Ghaziabad | Mittal Car Care",
-  description: "Professional AC service, gas refilling, compressor repair and cooling system diagnostics for all car brands in Ghaziabad.",
+  description: "Car AC not cooling? Gas refill, compressor repair, filters and cooling checks for all brands at Raj Bagh, Sahibabad, Ghaziabad. Call 96547 00404.",
 };
 
 const servicePackages = [

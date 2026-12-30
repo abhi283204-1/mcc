@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Insurance Claims in Ghaziabad | Mittal Car Care",
-  description: "Hassle-free car insurance claims - accidental repairs, fire damage, flood damage, windshield replacement, theft claims with cashless facility in Ghaziabad.",
+  title: "Car Insurance Claim Repair in Ghaziabad | Mittal Car Care",
+  description: "Accident repair with insurance claim help: we inspect the damage, file the claim and repair your car at Raj Bagh, Sahibabad, Ghaziabad. Call 96547 00404.",
 };
 
 const knowYourPolicy = [

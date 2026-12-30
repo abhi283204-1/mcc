@@ -18,7 +18,7 @@ import Areas from "@/components/sections/Areas";
 
 export const metadata: Metadata = {
   title: "Car Battery Replacement in Ghaziabad | Mittal Car Care",
-  description: "Car battery replacement from Amaron, Exide, Livguard with free installation. Alternator repair & replacement services in Ghaziabad.",
+  description: "Car battery check and replacement with leading brands at Raj Bagh, Sahibabad, Ghaziabad. Fitting at our workshop. Call 96547 00404.",
 };
 
 const amaron = [

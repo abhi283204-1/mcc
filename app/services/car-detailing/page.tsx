@@ -17,7 +17,7 @@ import {
 
 export const metadata: Metadata = {
   title: "PPF & Ceramic Coating in Ghaziabad | Mittal Car Care",
-  description: "Professional car detailing services in Ghaziabad. Ceramic coating, teflon coating, PPF, rubbing & polishing, anti-rust coating for all car brands.",
+  description: "Paint protection film (PPF), ceramic, graphene and Teflon coating, rubbing and polishing at Raj Bagh, Sahibabad, Ghaziabad. Call 96547 00404.",
 };
 
 const polishing = [

@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "SOS Service in Ghaziabad | Mittal Car Care",
-  description: "24/7 emergency car breakdown assistance - tyre puncture, battery jumpstart, fuel delivery, towing, clutch breakdown & roadside assistance in Ghaziabad.",
+  title: "Car Breakdown Help in Ghaziabad | Mittal Car Care",
+  description: "Car breakdown help near Sahibabad: tyre puncture, battery jump-start, towing and roadside repair. Call Mittal Car Care on 96547 00404.",
 };
 
 const sosServices = [

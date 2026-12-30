@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Engine Work & Turbo Repair in Ghaziabad | Mittal Car Care",
-  description: "Expert engine diagnostics, tuning, overhaul, oil leak repair and turbo repair & replacement in Ghaziabad. 40+ years of workshop experience. Genuine parts.",
+  title: "Car Engine & Turbo Repair in Ghaziabad | Mittal Car Care",
+  description: "Engine diagnostics, oil leak repair, overhaul and turbo repair for all car brands at Raj Bagh, Sahibabad, Ghaziabad. Call 96547 00404.",
 };
 
 const engineDiagnosticsTuning = [

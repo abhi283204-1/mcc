@@ -18,7 +18,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Car Service & Repair in Ghaziabad | Mittal Car Care",
-  description: "Scheduled car service packages, brake maintenance and repair for all car brands in Ghaziabad. Basic, Standard & Comprehensive services available.",
+  description: "Periodic car service, repairs and brake work for all car brands at Raj Bagh, Sahibabad, Ghaziabad. Free pickup & drop. Call 96547 00404 to book.",
 };
 
 const scheduledPackages = [

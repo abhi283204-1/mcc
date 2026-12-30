@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Denting & Painting in Ghaziabad | Mittal Car Care",
-  description: "Professional car denting & painting services in Ghaziabad. 100% color match, 2 years warranty, doorstep pickup & drop. All brands serviced.",
+  title: "Car Denting & Painting in Ghaziabad | Mittal Car Care",
+  description: "Dent, scratch and bumper repair with a dedicated paint booth and colour matching. All car brands, Raj Bagh, Sahibabad. Call 96547 00404.",
 };
 
 const frontSide = [

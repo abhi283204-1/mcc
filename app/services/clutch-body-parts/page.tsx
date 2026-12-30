@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Clutch & Body Parts in Ghaziabad | Mittal Car Care",
-  description: "Professional clutch replacement, body part replacement and custom repair services in Ghaziabad. Genuine spare parts with warranty.",
+  title: "Clutch & Body Parts Repair in Ghaziabad | Mittal Car Care",
+  description: "Clutch replacement and body part repair or replacement for all car brands at Raj Bagh, Sahibabad, Ghaziabad. Call 96547 00404 for a quote.",
 };
 
 const clutch = [

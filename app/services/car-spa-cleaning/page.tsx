@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Car Spa & Cleaning in Ghaziabad | Mittal Car Care",
-  description: "Professional car spa, interior cleaning, deep cleaning, rubbing & polishing, rat repellent treatment and sunroof service in Ghaziabad.",
+  title: "Car Wash & Spa in Sahibabad, Ghaziabad | Mittal Car Care",
+  description: "Car spa, snow-foam wash, interior deep cleaning, rubbing and polishing at Raj Bagh, Sahibabad, Ghaziabad. Book on WhatsApp 96547 00404.",
 };
 
 const spa = [

@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Suspension & Fitments in Ghaziabad | Mittal Car Care",
-  description: "Professional suspension repair, steering repair, shock absorber replacement and fitment services in Ghaziabad. All car brands serviced.",
+  title: "Suspension & Steering Repair in Ghaziabad | Mittal Car Care",
+  description: "Suspension, steering and shock absorber repair for a smooth, safe drive. All car brands at Raj Bagh, Sahibabad, Ghaziabad. Call 96547 00404.",
 };
 
 const steering = [

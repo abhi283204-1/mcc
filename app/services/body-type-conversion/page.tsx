@@ -16,8 +16,8 @@ import {
 } from "@/lib/mcc-api";
 
 export const metadata: Metadata = {
-  title: "Body Type Conversion in Ghaziabad | Mittal Car Care",
-  description: "New generation facelift, top variant upgrades, bumper & light conversion, alloy wheel upgrade and custom body kits in Ghaziabad. Factory-like finish guaranteed.",
+  title: "Car Facelift & Conversion in Ghaziabad | Mittal Car Care",
+  description: "Facelift kits, top-variant upgrades, bumper and light conversions for your car at Raj Bagh, Sahibabad, Ghaziabad. Call 96547 00404.",
 };
 
 const bodyFacelift = [
