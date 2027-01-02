@@ -19,11 +19,18 @@ interface GalleryImage {
 
 const galleryImages: GalleryImage[] = [
   // Before & After
-  { src: "/images/before2.jpg", alt: "Before denting & painting", category: "Before & After" },
-  { src: "/images/after2.jpg", alt: "After denting & painting", category: "Before & After" },
-  { src: "/images/before3.jpg", alt: "Before repair work", category: "Before & After" },
-  { src: "/images/after3.jpg", alt: "After repair work", category: "Before & After" },
-  { src: "/images/after1.jpg", alt: "After car detailing", category: "Before & After" },
+  { src: "/images/ba-creta-dent-paint.jpg", alt: "Creta Dent & Paint before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-baleno-dent-paint.jpg", alt: "Baleno Dent & Paint before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-i20-dent-paint.jpg", alt: "i20 Dent & Paint before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-etios-restoration.jpg", alt: "Etios Restoration before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-vento-dent-paint.jpg", alt: "Vento Dent & Paint before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-tiago-dent-paint.jpg", alt: "Tiago Dent & Paint before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-punch-rubbing.jpg", alt: "Punch Rubbing & Polish before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-xev9s-ceramic-coating.jpg", alt: "XEV 9S Ceramic Coating before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-seltos-ppf.jpg", alt: "Seltos PPF before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-venue-ppf.jpg", alt: "Venue PPF before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-scorpio-led-upgrade.jpg", alt: "Scorpio LED Upgrade before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
+  { src: "/images/ba-creta-seat-covers.jpg", alt: "Creta Seat Covers before and after at Mittal Car Care, Ghaziabad", category: "Before & After" },
 
   // Services
   { src: "/images/Icons/Comprehensive-Service.jpeg", alt: "Comprehensive car service", category: "Services" },

@@ -16,30 +16,10 @@ export default function BeforeAfter() {
           <Swiper modules={[Navigation]} navigation={isSingle ? false : { prevEl: ".ba-prev", nextEl: ".ba-next" }} spaceBetween={24} slidesPerView={1} breakpoints={{ 640: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } }}>
             {BEFORE_AFTER.map((item, index) => (
               <SwiperSlide key={`${item.title}-${index}`}>
-                <div className="relative rounded-2xl overflow-hidden aspect-[4/3]">
-                  <div className="absolute inset-0 flex">
-                    {/* Before - Left Half */}
-                    <div className="relative w-1/2 h-full overflow-hidden">
-                      <img src={item.before} alt={`Before - ${item.title}`} className="absolute inset-0 w-full h-full object-cover" />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-                      <span className="absolute bottom-3 left-3 text-white text-xs font-semibold bg-red-500/80 backdrop-blur-sm px-3 py-1 rounded-full">
-                        Before
-                      </span>
-                    </div>
-                    {/* After - Right Half */}
-                    <div className="relative w-1/2 h-full overflow-hidden">
-                      <img src={item.after} alt={`After - ${item.title}`} className="absolute inset-0 w-full h-full object-cover" />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-                      <span className="absolute bottom-3 right-3 text-white text-xs font-semibold bg-green-500/80 backdrop-blur-sm px-3 py-1 rounded-full">
-                        After
-                      </span>
-                    </div>
-                  </div>
-                  {/* Divider */}
-                  <div className="absolute left-1/2 top-0 bottom-0 w-[2px] bg-white z-10 -translate-x-1/2" />
-                  {/* Title */}
-                  <div className="absolute bottom-0 left-0 right-0 flex justify-center pb-10 pointer-events-none z-10">
-                    <span className="text-white font-semibold text-sm bg-black/50 backdrop-blur-sm px-4 py-1.5 rounded-full">
+                <div className="relative rounded-2xl overflow-hidden aspect-[3/4] bg-gray-900 shadow-md">
+                  <img src={item.image} alt={`${item.title} before and after at Mittal Car Care, Ghaziabad`} loading="lazy" className="absolute inset-0 w-full h-full object-contain" />
+                  <div className="absolute bottom-0 left-0 right-0 flex justify-center pb-3 pointer-events-none z-10">
+                    <span className="text-white font-semibold text-sm bg-black/60 backdrop-blur-sm px-4 py-1.5 rounded-full">
                       {item.title}
                     </span>
                   </div>

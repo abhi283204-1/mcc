@@ -33,9 +33,18 @@ export const SERVICES = [
 ];
 
 export const BEFORE_AFTER = [
-  { title: "Dent Removal", before: "/images/before2.jpg", after: "/images/after2.jpg" },
-  { title: "Dent Removal", before: "/images/before2.jpg", after: "/images/after3.jpg" },
-  { title: "Dent Removal", before: "/images/before2.jpg", after: "/images/after2.jpg" },
+  { title: "Creta Dent & Paint", image: "/images/ba-creta-dent-paint.jpg" },
+  { title: "Baleno Dent & Paint", image: "/images/ba-baleno-dent-paint.jpg" },
+  { title: "i20 Dent & Paint", image: "/images/ba-i20-dent-paint.jpg" },
+  { title: "Etios Restoration", image: "/images/ba-etios-restoration.jpg" },
+  { title: "Vento Dent & Paint", image: "/images/ba-vento-dent-paint.jpg" },
+  { title: "Tiago Dent & Paint", image: "/images/ba-tiago-dent-paint.jpg" },
+  { title: "Punch Rubbing & Polish", image: "/images/ba-punch-rubbing.jpg" },
+  { title: "XEV 9S Ceramic Coating", image: "/images/ba-xev9s-ceramic-coating.jpg" },
+  { title: "Seltos PPF", image: "/images/ba-seltos-ppf.jpg" },
+  { title: "Venue PPF", image: "/images/ba-venue-ppf.jpg" },
+  { title: "Scorpio LED Upgrade", image: "/images/ba-scorpio-led-upgrade.jpg" },
+  { title: "Creta Seat Covers", image: "/images/ba-creta-seat-covers.jpg" },
 ];
 
 export const WHY_CHOOSE_US = [
