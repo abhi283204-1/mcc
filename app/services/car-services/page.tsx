@@ -6,6 +6,8 @@ import PackageCard from "@/components/ac-service/PackageCard";
 import CarBrandGrid from "@/components/ac-service/CarBrandGrid";
 // VideoReviews import removed — hidden until real videos are ready
 import Testimonials from "@/components/sections/Testimonials";
+import FAQBlock from "@/components/seo/FAQBlock";
+import { SERVICE_FAQS } from "@/lib/service-faqs";
 import Process from "@/components/sections/Process";
 import Areas from "@/components/sections/Areas";
 
@@ -223,6 +225,9 @@ export default async function CarServicesPage() {
           </div>
         </div>
         {/* <VideoReviews /> — hidden until real videos are ready */}
+        <div className="max-w-[1280px] mx-auto px-4 md:px-6 lg:px-8">
+          <FAQBlock faqs={SERVICE_FAQS["car-services"]} />
+        </div>
         <Testimonials />
         <Process />
         <Areas />

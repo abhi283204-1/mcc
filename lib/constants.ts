@@ -88,9 +88,9 @@ export const PROCESS_STEPS = [
 ];
 
 export const AREAS = [
+  "Sahibabad", "Vaishali", "Indirapuram", "Shalimar Garden",
   "Dilshad Garden", "Shahdara", "Vivek Vihar", "East Delhi",
-  "Ghaziabad", "Mayur Vihar", "Preet Vihar", "Vaishali",
-  "Laxmi Nagar", "Sahibabad", "Indirapuram",
+  "Ghaziabad", "Mayur Vihar", "Preet Vihar", "Laxmi Nagar",
 ];
 
 export const BRANDS = [
@@ -157,6 +157,7 @@ export const FOOTER_LINKS = {
     { label: "Services", href: "#services" },
     { label: "About Us", href: "/about" },
     { label: "Gallery", href: "/gallery" },
+    { label: "Blog", href: "/blog" },
     { label: "Brands", href: "/#brands" },
     { label: "Contact Us", href: "/contact" },
     { label: "Terms & Conditions", href: "/terms-and-conditions" },
@@ -181,6 +182,7 @@ export const FOOTER_LINKS = {
     { label: "Insurance Claims", href: "/services/insurance-claims" },
     { label: "Engine Work & Turbo", href: "/services/engine-work-turbo" },
     { label: "Body Type Conversion", href: "/services/body-type-conversion" },
+    { label: "Car Accessories", href: "/services/car-accessories" },
   ],
 };
 

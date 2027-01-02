@@ -12,9 +12,7 @@ const nextConfig = {
       { source: "/about-us", destination: "/about", permanent: true },
       { source: "/contact-us", destination: "/contact", permanent: true },
       { source: "/book-online", destination: "/select-car", permanent: true },
-      { source: "/blog", destination: "/", permanent: true },
-      { source: "/blog/:path*", destination: "/", permanent: true },
-      { source: "/post/:slug*", destination: "/", permanent: true },
+      { source: "/post/:slug*", destination: "/blog", permanent: true },
     ];
   },
 };
