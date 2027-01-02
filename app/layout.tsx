@@ -52,7 +52,12 @@ const businessSchema = {
   ],
   areaServed: ["Sahibabad", "Ghaziabad", "Vaishali", "Indirapuram", "Shalimar Garden", "Dilshad Garden", "Shahdara", "East Delhi"],
   hasMap: "https://maps.google.com/?cid=4867404273702234050",
-  sameAs: ["https://maps.google.com/?cid=4867404273702234050"],
+  sameAs: [
+    "https://maps.google.com/?cid=4867404273702234050",
+    "https://www.facebook.com/p/Mittal-Car-Scanning-100057513516646/",
+    "https://www.instagram.com/mittal.carcare/",
+    "https://www.youtube.com/@mittalcarcare",
+  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

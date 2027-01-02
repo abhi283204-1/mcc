@@ -141,12 +141,15 @@ export const BRAND_MODELS: Record<string, string[]> = {
 export const FUEL_TYPES = ["Petrol", "Diesel", "CNG", "Electric"] as const;
 
 export const VIDEO_REVIEWS = [
-  { thumbnail: "/images/video-1.jpg", duration: "02:15", title: "Customer Review 1" },
-  { thumbnail: "/images/video-2.jpg", duration: "01:40", title: "Customer Review 2" },
-  { thumbnail: "/images/video-3.jpg", duration: "02:05", title: "Customer Review 3" },
-  { thumbnail: "/images/video-4.jpg", duration: "01:36", title: "Customer Review 4" },
-  { thumbnail: "/images/video-5.jpg", duration: "02:28", title: "Customer Review 5" },
+  { id: "JDWsCTik3Cs", title: "Tata Tiago – customer feedback" },
+  { id: "Eh8dXc8-f60", title: "Old Brezza to new 2021 look – full upgrade" },
+  { id: "gx9VefikGZY", title: "Denting & painting at Mittal Car Care" },
+  { id: "pmwBhJhnnMk", title: "Car AC service – complete process" },
+  { id: "2Ogp_D9RmLI", title: "Periodic car service" },
+  { id: "Q4XLezGhS1E", title: "Inside Mittal Car Care" },
 ];
+
+export const YOUTUBE_CHANNEL = "https://www.youtube.com/@mittalcarcare";
 
 export const FOOTER_LINKS = {
   quickLinks: [
@@ -188,5 +191,5 @@ export const CONTACT_INFO = {
   phones: ["+91 9654700404", "+91 8796084609"],
   workingHours: "9:30 AM – 7:00 PM",
   workingDays: "Monday – Sunday (Tuesday Closed)",
-  socials: { facebook: "#", instagram: "#", whatsapp: "https://wa.me/919654700404", youtube: "#" },
+  socials: { facebook: "https://www.facebook.com/p/Mittal-Car-Scanning-100057513516646/", instagram: "https://www.instagram.com/mittal.carcare/", whatsapp: "https://wa.me/919654700404", youtube: "https://www.youtube.com/@mittalcarcare" },
 };
