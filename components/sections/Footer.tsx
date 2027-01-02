@@ -18,9 +18,9 @@ export default function Footer() {
           {/* Logo and company information */}
           <div className="min-w-0">
             <img
-              src="/images/logo.png"
-              alt="Mittal Car Care"
-              className="mb-3 h-20 w-auto max-w-full object-contain object-left sm:h-24"
+              src="/images/logo-lockup-white.png"
+              alt="Mittal Car Care – Experienced. Trusted. Genuine."
+              className="mb-4 h-10 w-auto max-w-full object-contain object-left sm:h-12"
             />
             <p className="mb-4 max-w-sm text-sm leading-relaxed">
               Professional car care services with trust, quality &amp; transparency. Your car is in safe hands.

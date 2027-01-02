@@ -39,22 +39,13 @@ export default function Navbar() {
           className="flex min-w-0 shrink items-center gap-1.5 sm:gap-3"
         >
           <Image
-            src="/images/logo.png"
-            alt="Mittal Car Care logo"
-            width={100}
-            height={64}
+            src="/images/logo-lockup-blue.png"
+            alt="Mittal Car Care – Experienced. Trusted. Genuine."
+            width={600}
+            height={100}
             priority
-            className="h-[44px] w-[54px] shrink-0 object-contain sm:h-[62px] sm:w-[90px]"
+            className="h-[34px] w-auto shrink-0 object-contain sm:h-[48px]"
           />
-          <div className="min-w-0 leading-[1.05]">
-            <div className="whitespace-nowrap text-[12px] font-black tracking-tight sm:text-lg">
-              <span className="text-[#C62828]">MITTAL</span>{" "}
-              <span className="text-[#174A8B]">CAR CARE</span>
-            </div>
-            <span className="mt-1 block whitespace-nowrap text-[8px] font-normal text-slate-500 sm:text-[10px]">
-              Expertise. Trust. Quality.
-            </span>
-          </div>
         </Link>
 
         {/* Desktop navigation */}
