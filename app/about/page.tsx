@@ -125,7 +125,7 @@ export default function AboutPage() {
                 <span className="text-[#0A5BFF] text-sm font-semibold">Who We Are</span>
                 <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mt-2 mb-5 leading-tight">Complete Car Care Solutions Under One Roof</h2>
                 <div className="space-y-3 text-gray-500 text-sm leading-relaxed">
-                  <p>Mittal Car Care is a trusted multi-brand car service center in Raj Bagh, Sahibabad (Delhi NCR). Our family has been in the car care business since 1984, and Mittal Car Care has served car owners since 1993. We specialize in car repair, diagnostics, denting-painting, detailing, and all mechanical services.</p>
+                  <p>Mittal Car Care is a trusted multi-brand car service center in Raj Bagh, Sahibabad (Delhi NCR). Our founder has been repairing cars since 1983 (40+ years of experience, over 10 lakh cars), and Mittal Car Care has served car owners since 1993. We specialize in car repair, diagnostics, denting-painting, detailing, and all mechanical services.</p>
                   <p>We use 100% genuine spare parts, modern diagnostic tools, and employ certified technicians to deliver the best results. Our commitment to transparency means no hidden charges — you only pay for what you need.</p>
                   <p>With complimentary pickup & drop services and insurance claim assistance, we make car care hassle-free for thousands of satisfied customers across Delhi NCR.</p>
                 </div>
