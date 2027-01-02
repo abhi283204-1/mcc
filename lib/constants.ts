@@ -185,8 +185,8 @@ export const FOOTER_LINKS = {
 };
 
 export const CONTACT_INFO = {
-  address: "S5 Vrindavan Garden, Raj Bagh, Sahibabad, Ghaziabad, Uttar Pradesh 201005",
-  address2: "S5 Vrindavan Garden, Raj Bagh, Sahibabad, Ghaziabad, Uttar Pradesh 201005",
+  address: "S5 Vrindavan Garden, Raj Bagh, Sahibabad, Ghaziabad, Uttar Pradesh 201006",
+  address2: "S5 Vrindavan Garden, Raj Bagh, Sahibabad, Ghaziabad, Uttar Pradesh 201006",
   email: "mittalcarcare@gmail.com",
   phones: ["+91 9654700404", "+91 8796084609"],
   workingHours: "9:30 AM – 7:00 PM",
