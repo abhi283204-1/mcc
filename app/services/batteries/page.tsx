@@ -159,10 +159,10 @@ export default async function BatteriesPage() {
             {/* LEFT COLUMN */}
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                Car Battery Replacement in Ghaziabad
+                Car Battery Replacement in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted local <span className="font-semibold text-gray-900">car battery specialist</span> serving Ghaziabad with genuine batteries from top brands and free installation.
+                Your trusted local <span className="font-semibold text-gray-900">car battery specialist</span> serving Delhi NCR with genuine batteries from top brands and free installation.
               </p>
 
               {/* Amaron */}

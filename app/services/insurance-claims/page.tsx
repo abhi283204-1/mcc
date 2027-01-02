@@ -224,10 +224,10 @@ export default async function InsuranceClaimsPage() {
             {/* LEFT COLUMN */}
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                Insurance Claims in Ghaziabad
+                Insurance Claims in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted local <span className="font-semibold text-gray-900">insurance claim specialist</span> serving Ghaziabad with hassle-free cashless insurance claims, accidental repairs & theft assistance.
+                Your trusted local <span className="font-semibold text-gray-900">insurance claim specialist</span> serving Delhi NCR with hassle-free cashless insurance claims, accidental repairs & theft assistance.
               </p>
 
               {/* Know Your Policy */}

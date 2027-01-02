@@ -118,7 +118,7 @@ export default function HeroBanner() {
             <p className="mb-3 text-[30px] font-extrabold leading-[1.25] text-white">
               Trusted Car Repair &
               Multi-Brand Service
-              Center <span className="text-[#0b46bf]">in Ghaziabad</span>.
+              Center <span className="text-[#0b46bf]">in Delhi NCR</span>.
             </p>
 
             <p className="mb-5 text-[13px] font-medium leading-[22px] text-white/80">
@@ -210,7 +210,7 @@ export default function HeroBanner() {
                   Trusted Car Repair &
                   <br /> Multi-Brand Service
                   <br /> Center{" "}
-                  <span className="text-[#0b46bf]">in Ghaziabad</span>.
+                  <span className="text-[#0b46bf]">in Delhi NCR</span>.
                 </h1>
 
                 <p className="mb-5 max-w-[420px] text-[14px] leading-[22px] text-white/80">

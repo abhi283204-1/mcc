@@ -391,7 +391,7 @@ export default async function EngineWorkTurboPage() {
             {/* LEFT COLUMN */}
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                Engine Work &amp; Turbo in Ghaziabad
+                Engine Work &amp; Turbo in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
                 Engine or turbo trouble? From diagnostics to complete rebuilds, our technicians handle it with precision and genuine components. With over{" "}

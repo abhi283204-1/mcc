@@ -91,7 +91,7 @@ export default function AboutPage() {
               ABOUT MITTAL CAR CARE
             </motion.span>
             <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} className="text-xl md:text-3xl lg:text-[36px] font-bold text-white leading-tight max-w-2xl">
-              Your Trusted Multi-Brand Car Service Partner in Ghaziabad
+              Your Trusted Multi-Brand Car Service Partner in Delhi NCR
             </motion.h1>
             <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} className="text-gray-200 text-xs md:text-sm mt-4 max-w-xl leading-relaxed">
               We provide professional car repair, detailing, diagnostics, denting-painting and premium car care services with transparency, genuine parts, and expert technicians.

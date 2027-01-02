@@ -224,10 +224,10 @@ export default async function ClutchBodyPartsPage() {
             {/* LEFT COLUMN */}
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                Clutch & Body Parts in Ghaziabad
+                Clutch & Body Parts in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted local <span className="font-semibold text-gray-900">clutch & body parts specialist</span> serving Ghaziabad with genuine spare parts and expert fitting services.
+                Your trusted local <span className="font-semibold text-gray-900">clutch & body parts specialist</span> serving Delhi NCR with genuine spare parts and expert fitting services.
               </p>
 
               {/* Clutch */}

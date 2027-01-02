@@ -332,7 +332,7 @@ export default async function BodyTypeConversionPage() {
             {/* LEFT COLUMN */}
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                Body Type Conversion in Ghaziabad
+                Body Type Conversion in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-4">
                 Give your car a new identity. With over{" "}

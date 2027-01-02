@@ -27,7 +27,7 @@ export default function Hero() {
             </span>
             <h1 className="mb-5 text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl xl:mb-6 xl:text-6xl">
               Trusted Car Repair & Multi-Brand Service Center{" "}
-              <span className="text-primary">in Ghaziabad</span>
+              <span className="text-primary">in Delhi NCR</span>
             </h1>
             <p className="mb-6 max-w-xl text-base leading-relaxed text-gray-200 sm:text-lg xl:mb-7">
               Professional diagnostics, repair, detailing, denting-painting and premium car care services under one roof.

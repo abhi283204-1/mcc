@@ -168,10 +168,10 @@ export default async function TyresWheelCarePage() {
             {/* LEFT COLUMN */}
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                Tyres & Wheel Care in Ghaziabad
+                Tyres & Wheel Care in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted local <span className="font-semibold text-gray-900">tyre & wheel care specialist</span> serving Ghaziabad with top brand tyres and complete wheel care services.
+                Your trusted local <span className="font-semibold text-gray-900">tyre & wheel care specialist</span> serving Delhi NCR with top brand tyres and complete wheel care services.
               </p>
 
               {/* Apollo */}

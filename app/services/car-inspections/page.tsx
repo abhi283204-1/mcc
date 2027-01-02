@@ -164,10 +164,10 @@ export default async function CarInspectionsPage() {
             {/* LEFT COLUMN */}
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                Car Inspection & Diagnostics in Ghaziabad
+                Car Inspection & Diagnostics in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted local <span className="font-semibold text-gray-900">car inspection specialist</span> serving Ghaziabad with comprehensive diagnostics, engine scanning & pre-purchase inspection services.
+                Your trusted local <span className="font-semibold text-gray-900">car inspection specialist</span> serving Delhi NCR with comprehensive diagnostics, engine scanning & pre-purchase inspection services.
               </p>
 
               {/* Inspections */}

@@ -167,10 +167,10 @@ export default async function CarDetailingPage() {
             {/* LEFT COLUMN */}
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                Car Detailing Services in Ghaziabad
+                Car Detailing Services in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted local <span className="font-semibold text-gray-900">car detailing specialist</span> serving Ghaziabad with premium ceramic coating, teflon coating, PPF & polishing services.
+                Your trusted local <span className="font-semibold text-gray-900">car detailing specialist</span> serving Delhi NCR with premium ceramic coating, teflon coating, PPF & polishing services.
               </p>
 
               {/* Polishing */}

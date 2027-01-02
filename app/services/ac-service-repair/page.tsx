@@ -238,10 +238,10 @@ const mergedUnder199 = mergeActivePackages(under199);
             <div>
               {/* Page Title */}
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                AC Service & Repair in Ghaziabad
+                AC Service & Repair in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted local <span className="font-semibold text-gray-900">car AC specialist</span> serving Ghaziabad with premium doorstep AC service & repair.
+                Your trusted local <span className="font-semibold text-gray-900">car AC specialist</span> serving Delhi NCR with premium doorstep AC service & repair.
               </p>
 
               {/* Service Packages */}

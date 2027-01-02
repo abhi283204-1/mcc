@@ -221,10 +221,10 @@ export default async function SOSServicePage() {
             {/* LEFT COLUMN */}
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                SOS Service in Ghaziabad
+                SOS Service in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted <span className="font-semibold text-gray-900">24/7 emergency roadside assistance</span> serving Ghaziabad with tyre puncture repair, battery jumpstart, towing & breakdown services.
+                Your trusted <span className="font-semibold text-gray-900">24/7 emergency roadside assistance</span> serving Delhi NCR with tyre puncture repair, battery jumpstart, towing & breakdown services.
               </p>
 
               {/* SOS Services */}

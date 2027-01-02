@@ -273,10 +273,10 @@ export default async function SuspensionFitmentsPage() {
             {/* LEFT COLUMN */}
             <div>
               <h1 className="text-2xl md:text-3xl font-extrabold text-gray-900 mb-2">
-                Suspension & Fitments in Ghaziabad
+                Suspension & Fitments in Delhi NCR
               </h1>
               <p className="text-gray-500 text-[15px] mb-8">
-                Your trusted local <span className="font-semibold text-gray-900">suspension & fitment specialist</span> serving Ghaziabad with expert steering, suspension and fitment services.
+                Your trusted local <span className="font-semibold text-gray-900">suspension & fitment specialist</span> serving Delhi NCR with expert steering, suspension and fitment services.
               </p>
 
               {/* Steering */}
