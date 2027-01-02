@@ -29,7 +29,7 @@ const fadeUp = {
 
 const contactCards = [
   { icon: MapPin, title: "Workshop Address", detail: "S5 Vrindavan Garden, Raj Bagh,\nSahibabad, Ghaziabad, UP 201006" },
-  { icon: Phone, title: "Phone Number", detail: "+91 96547 00404\n+91 87960 84609" },
+  { icon: Phone, title: "Phone Number", detail: "+91 96547 00404" },
   { icon: Mail, title: "Email Address", detail: "mittalcarcare@gmail.com" },
   { icon: Clock, title: "Working Hours", detail: "Mon - Sun: 9:30 AM - 7:00 PM\n(Tuesday Closed)" },
 ];

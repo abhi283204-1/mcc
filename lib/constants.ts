@@ -188,7 +188,7 @@ export const CONTACT_INFO = {
   address: "S5 Vrindavan Garden, Raj Bagh, Sahibabad, Ghaziabad, Uttar Pradesh 201006",
   address2: "S5 Vrindavan Garden, Raj Bagh, Sahibabad, Ghaziabad, Uttar Pradesh 201006",
   email: "mittalcarcare@gmail.com",
-  phones: ["+91 9654700404", "+91 8796084609"],
+  phones: ["+91 9654700404"],
   workingHours: "9:30 AM – 7:00 PM",
   workingDays: "Monday – Sunday (Tuesday Closed)",
   socials: { facebook: "https://www.facebook.com/p/Mittal-Car-Scanning-100057513516646/", instagram: "https://www.instagram.com/mittal.carcare/", whatsapp: "https://wa.me/919654700404", youtube: "https://www.youtube.com/@mittalcarcare" },

@@ -92,7 +92,7 @@ export default function ReturnRefundPolicy() {
                 To initiate a return or refund request, please contact us through any of the following channels:
               </p>
               <ul className="list-disc pl-6 space-y-2 text-gray-700">
-                <li><strong>Phone:</strong> +91 9654700404, +91 8796084609</li>
+                <li><strong>Phone:</strong> +91 9654700404</li>
                 <li><strong>Email:</strong> mittalcarcare@gmail.com</li>
                 <li><strong>Visit Us:</strong> S5 Vrindavan Garden, Raj Bagh, Sahibabad, Ghaziabad, Uttar Pradesh 201006</li>
                 <li><strong>Working Hours:</strong> Monday to Sunday, 9:30 AM – 7:00 PM (Tuesday Closed)</li>
